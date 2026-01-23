@@ -280,12 +280,12 @@ export function getApplicationGuide(card) {
       {
         step: 1,
         title: '카드사 홈페이지/앱 접속',
-        description: `${card.bank} 홈페이지 또는 모바일 앱 실행`
+        description: `${card.bank || '해당 카드사'} 홈페이지 또는 모바일 앱 실행`
       },
       {
         step: 2,
         title: '카드 신청',
-        description: `"${card.name}" 검색 후 신청하기 클릭`
+        description: `"${card.name || '원하시는 카드'}" 검색 후 신청하기 클릭`
       },
       {
         step: 3,

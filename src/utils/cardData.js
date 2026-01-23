@@ -28,7 +28,7 @@ export const climateCard = {
   description: '서울 시내 대중교통 무제한 이용',
   pricing: {
     monthly: 62000,
-    student: 가능 // 대학생도 이용 가능
+    student: true // 대학생도 이용 가능
   },
   coverage: '서울 지하철, 버스, 따릉이 무제한',
   eligibility: '누구나 (서울 주요 활동자)',

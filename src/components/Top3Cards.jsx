@@ -29,10 +29,10 @@ function Top3Cards({ recommendations, userProfile }) {
           }}>
             <div className="card-header">
               <div>
-                <h3 className="card-title">{card.name || card.bank + ' ' + card.name}</h3>
+                <h3 className="card-title">{card.name || (card.bank ? card.bank + ' ' + card.name : '알 수 없는 카드')}</h3>
                 <p style={{ fontSize: '14px', color: '#666', marginTop: '5px' }}>
                   {card.type === 'public' ? '공공 교통카드' : 
-                   `${card.bank} / ${card.type}`}
+                   `${card.bank || '카드사'} / ${card.type || '체크카드'}`}
                 </p>
               </div>
               {badge && (
